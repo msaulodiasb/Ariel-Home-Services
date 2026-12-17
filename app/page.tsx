@@ -40,7 +40,7 @@ export default function ArielHomeServicesLanding() {
   const handleCTAClick = () => {
     if (isMobile()) {
       // Mobile: Open SMS
-      window.open("sms:+19414026077?body=Hello! I would like to request a quote for handyman services.", "_self")
+      window.open("sms:+19419141004?body=Hello! I would like to request a quote for handyman services.", "_self")
     } else {
       // Desktop: Open Gmail in browser (or default webmail)
       const subject = encodeURIComponent("Quote Request - Ariel Home Services")
@@ -80,7 +80,7 @@ export default function ArielHomeServicesLanding() {
             <div className="hidden md:flex items-center space-x-6">
               <div className="flex items-center space-x-2 text-white">
                 <Phone className="h-4 w-4 text-teal-200" />
-                <span className="font-semibold text-sm">(941) 323-2747</span>
+                <span className="font-semibold text-sm">(941) 914-1004</span>
               </div>
               <Button className="bg-orange-500 hover:bg-orange-600 text-white font-semibold" onClick={handleCTAClick}>
                 Schedule Now
@@ -202,7 +202,7 @@ export default function ArielHomeServicesLanding() {
                 onClick={handleCTAClick}
               >
                 <Phone className="h-4 w-4 md:h-5 md:w-5 mr-2" />
-                Call Now: (941) 402-6077
+                Call Now: (941) 914-1004
               </Button>
             </div>
           </div>
@@ -1407,7 +1407,7 @@ export default function ArielHomeServicesLanding() {
             <div>
               <h3 className="font-semibold mb-3 md:mb-4 text-teal-400 text-sm md:text-base">Contact</h3>
               <div className="space-y-1 md:space-y-2 text-xs md:text-sm text-gray-400">
-                <p>📞 (941) 402-6077</p>
+                <p>📞 (941) 914-1004</p>
                 <p>📧 arielhomeservices1@gmail.com</p>
                 <p>📍 Serving Sarasota, FL and Region</p>
               </div>
